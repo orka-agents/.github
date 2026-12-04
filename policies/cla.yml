@@ -28,6 +28,7 @@ configuration:
          - learn-build-service-test[bot]
          - learn-build-service-ppe[bot]
          - learn-build-service-prod[bot]
+         - orka-agents[bot]
          - CBL-Mariner-Bot
          - pbicvbot
          - acomghbot
